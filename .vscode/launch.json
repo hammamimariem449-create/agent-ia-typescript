@@ -1,0 +1,41 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Lancer l'Agent IA (Interactif)",
+      "type": "node",
+      "request": "launch",
+      "program": "${workspaceFolder}/dist/src/index.js",
+      "preLaunchTask": "npm: build",
+      "console": "integratedTerminal",
+      "sourceMaps": true,
+      "outFiles": ["${workspaceFolder}/dist/**/*.js"]
+    },
+    {
+      "name": "Lancer l'Agent IA (Démo hors-ligne)",
+      "type": "node",
+      "request": "launch",
+      "program": "${workspaceFolder}/dist/src/index.js",
+      "args": [
+        "--demo",
+        "--prompt",
+        "Liste les fichiers du workspace, lis notes.txt et calcule le budget total."
+      ],
+      "preLaunchTask": "npm: build",
+      "console": "integratedTerminal",
+      "sourceMaps": true,
+      "outFiles": ["${workspaceFolder}/dist/**/*.js"]
+    },
+    {
+      "name": "Exécuter les tests (Debug)",
+      "type": "node",
+      "request": "launch",
+      "runtimeArgs": ["--test"],
+      "program": "${workspaceFolder}/dist/tests/agent.test.js",
+      "preLaunchTask": "npm: build",
+      "console": "integratedTerminal",
+      "sourceMaps": true,
+      "outFiles": ["${workspaceFolder}/dist/**/*.js"]
+    }
+  ]
+}

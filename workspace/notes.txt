@@ -1,0 +1,5 @@
+Notes de projet - Budget estimé
+- Hébergement cloud : 45.50 EUR
+- Nom de domaine : 14.50 EUR
+- Crédits API LLM : 40 EUR
+Objectif : compiler et exécuter l'agent IA dans VS Code.

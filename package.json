@@ -1,0 +1,26 @@
+{
+  "name": "agent-ia-vscode",
+  "version": "1.0.0",
+  "description": "Agent IA modulaire en TypeScript avec boucle Tool-Calling / ReAct, compilable et débogable dans VS Code",
+  "main": "dist/src/index.js",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch",
+    "clean": "node -e \"require('fs').rmSync('dist', { recursive: true, force: true })\"",
+    "start": "npm run build && node dist/src/index.js",
+    "demo": "npm run build && node dist/src/index.js --demo --prompt \"Liste les fichiers du workspace, lis notes.txt et calcule le budget total.\"",
+    "test": "npm run build && node --test dist/tests/*.test.js"
+  },
+  "keywords": [
+    "ai-agent",
+    "typescript",
+    "vscode",
+    "tool-calling",
+    "react-agent"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.2"
+  }
+}
